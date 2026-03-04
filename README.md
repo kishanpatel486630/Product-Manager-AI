@@ -1,6 +1,270 @@
-# 🤖 AI Requirements Gathering Dashboard
+<div align="center">
 
-> **Autonomous AI-powered system** that joins Zoom meetings, processes conversations, and generates professional product documentation — all without manual PM intervention.
+# 🤖 Product Manager AI
+
+### **Autonomous AI-Powered Product Management Platform**
+
+> Joins Zoom meetings · Transcribes conversations · Generates BRDs, Agile Plans, Roadmaps & more — all without manual PM intervention.
+
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)](https://nextjs.org)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.110-009688?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com)
+[![GPT-4o](https://img.shields.io/badge/GPT--4o-OpenAI-412991?style=for-the-badge&logo=openai)](https://openai.com)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-336791?style=for-the-badge&logo=postgresql)](https://postgresql.org)
+[![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker)](https://docker.com)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+
+</div>
+
+---
+
+## 📸 Screenshots
+
+### 🏠 Main Dashboard
+
+```
+╔══════════════════════════════════════════════════════════════════════════╗
+║  🤖 AI-PM Dashboard                              [+ New Meeting]        ║
+╠══════════╦═══════════════════════════════════════════════════════════════╣
+║          ║   📊 Overview                                                 ║
+║ 🏠 Home  ║  ┌──────────────┐ ┌──────────────┐ ┌──────────────┐         ║
+║          ║  │  12 Meetings │ │  47 Documents│ │  6 Agents    │         ║
+║ 📋 Meets ║  │    Total     │ │  Generated   │ │   Active     │         ║
+║          ║  └──────────────┘ └──────────────┘ └──────────────┘         ║
+║ ✅ QA    ║                                                               ║
+║          ║  📅 Recent Meetings                                           ║
+║ 🧠 QA-AI ║  ┌─────────────────────────────────────────────────────────┐ ║
+║          ║  │ ✅ Product Roadmap Q1    │ 2026-03-01 │ 7 docs generated │ ║
+║ ⚙️ Config ║  │ 🔄 Mobile App Planning  │ 2026-03-02 │ Processing...    │ ║
+║          ║  │ ✅ API Design Review     │ 2026-03-03 │ 7 docs generated │ ║
+╚══════════╩═══════════════════════════════════════════════════════════════╝
+```
+
+---
+
+### 📝 New Meeting — Start or Paste Transcript
+
+```
+╔══════════════════════════════════════════════════════════════════════════╗
+║  ← Back   Start New Meeting                                              ║
+╠══════════════════════════════════════════════════════════════════════════╣
+║                                                                          ║
+║   ┌──────────────────────────────────────────────────────────────────┐  ║
+║   │  Meeting Title:  [ Sprint Planning Session Q2 2026             ] │  ║
+║   │                                                                  │  ║
+║   │  Mode:  ◉ Paste Transcript   ○ Join via Zoom (Recall.ai)        │  ║
+║   │                                                                  │  ║
+║   │  Transcript:                                                     │  ║
+║   │  ┌────────────────────────────────────────────────────────────┐  │  ║
+║   │  │ John: Let's discuss the new checkout feature...            │  │  ║
+║   │  │ Sarah: I think we need a guest checkout option...          │  │  ║
+║   │  │ Mike: The backend needs to support OAuth too...            │  │  ║
+║   │  └────────────────────────────────────────────────────────────┘  │  ║
+║   │                                                                  │  ║
+║   │             [ 🚀  Process Transcript with AI  ]                  │  ║
+║   └──────────────────────────────────────────────────────────────────┘  ║
+╚══════════════════════════════════════════════════════════════════════════╝
+```
+
+---
+
+### ⚡ Real-Time AI Agent Processing
+
+```
+╔══════════════════════════════════════════════════════════════════════════╗
+║  Sprint Planning Session Q2 2026   •   🔄 Processing...                 ║
+╠══════════════════════════════════════════════════════════════════════════╣
+║                                                                          ║
+║   🤖 AI Agents Running                                                   ║
+║                                                                          ║
+║   ✅ Orchestrator Agent        ████████████████████  Done               ║
+║   ✅ Requirements Agent        ████████████████████  Done               ║
+║   ✅ Agile Planning Agent      ████████████████████  Done               ║
+║   🔄 Competitor Analysis       ███████████░░░░░░░░░  67%  Running...   ║
+║   ⏳ Roadmap Agent             ░░░░░░░░░░░░░░░░░░░░  Waiting           ║
+║   ⏳ Wireframe Agent           ░░░░░░░░░░░░░░░░░░░░  Waiting           ║
+║   ⏳ QA Validation Agent       ░░░░░░░░░░░░░░░░░░░░  Waiting           ║
+║                                                                          ║
+║   ⏱ Estimated time remaining: ~45 seconds                               ║
+╚══════════════════════════════════════════════════════════════════════════╝
+```
+
+---
+
+### 📄 Generated BRD / FRD Document Viewer
+
+```
+╔══════════════════════════════════════════════════════════════════════════╗
+║  📄 Business Requirements Document      [✏️ Edit]  [📥 Export .md]      ║
+╠══════════════════════════════════════════════════════════════════════════╣
+║                                                                          ║
+║  # Business Requirements Document                                        ║
+║  Project: Sprint Planning Session Q2 2026        Date: March 4, 2026    ║
+║                                                                          ║
+║  ## 1. Executive Summary                                                 ║
+║  This document outlines the business requirements for the new            ║
+║  eCommerce checkout feature including guest checkout, OAuth login        ║
+║  and backend payment processing.                                         ║
+║                                                                          ║
+║  ## 2. Business Objectives                                               ║
+║  - Reduce cart abandonment by implementing guest checkout                ║
+║  - Support OAuth 2.0 for social login                                    ║
+║  - Enable Stripe & PayPal payment integrations                           ║
+║                                                                          ║
+║  ## 3. Functional Requirements                                           ║
+║  FR-001: Guest Checkout                     Priority: HIGH               ║
+║  FR-002: OAuth Social Login                 Priority: HIGH               ║
+║  FR-003: Order Confirmation Email           Priority: MEDIUM             ║
+╚══════════════════════════════════════════════════════════════════════════╝
+```
+
+---
+
+### 🗺️ Product Roadmap View
+
+```
+╔══════════════════════════════════════════════════════════════════════════╗
+║  🗺️ Product Roadmap                     [✏️ Edit]  [📥 Export .md]      ║
+╠══════════════════════════════════════════════════════════════════════════╣
+║                                                                          ║
+║   MVP ──────────── V1 ──────────── V2 ──────────── Future               ║
+║   Q1 2026          Q2 2026          Q3 2026          Q4 2026             ║
+║   ┌────────────┐   ┌────────────┐   ┌────────────┐   ┌────────────┐    ║
+║   │ ✅ Auth    │   │ 🔄 Payments│   │ ⏳ Mobile  │   │ ⏳ AI Recs │    ║
+║   │ ✅ Checkout│   │ 🔄 Analytics│  │ ⏳ PWA     │   │ ⏳ Intl.   │    ║
+║   │ ✅ Orders  │   │ ⏳ Admin   │   │ ⏳ Push    │   │ ⏳ API v2  │    ║
+║   └────────────┘   └────────────┘   └────────────┘   └────────────┘    ║
+║                                                                          ║
+║   Tech Stack:  Next.js 14 + Tailwind   |   FastAPI + PostgreSQL          ║
+║   Infra: AWS ECS + RDS                 |   CI/CD: GitHub Actions         ║
+╚══════════════════════════════════════════════════════════════════════════╝
+```
+
+---
+
+### ✅ QA Test Case Management
+
+```
+╔══════════════════════════════════════════════════════════════════════════╗
+║  ✅ QA Projects                                      [+ New Project]    ║
+╠══════════════════════════════════════════════════════════════════════════╣
+║                                                                          ║
+║  ┌──────────────────────────────────────────────────────────────────┐   ║
+║  │  📁 Checkout Feature Tests                          [Open →]     │   ║
+║  │  Tests: 24  │  ✅ Passed: 18  │  ❌ Failed: 3  │  ⏳ Pending: 3 │   ║
+║  └──────────────────────────────────────────────────────────────────┘   ║
+║  ┌──────────────────────────────────────────────────────────────────┐   ║
+║  │  📁 Auth Module Tests                               [Open →]     │   ║
+║  │  Tests: 15  │  ✅ Passed: 15  │  ❌ Failed: 0  │  ⏳ Pending: 0 │   ║
+║  └──────────────────────────────────────────────────────────────────┘   ║
+║                                                                          ║
+║  Categories:  🧪 Functional  🔒 Security  ⚡ Performance  📱 UI/UX     ║
+╚══════════════════════════════════════════════════════════════════════════╝
+```
+
+---
+
+### 🧠 QA-Sentinel AI Chat Interface
+
+```
+╔══════════════════════════════════════════════════════════════════════════╗
+║  🧠 QA-Sentinel                         Status: 🟢 LLM Connected        ║
+╠══════════════════════════════════════════════════════════════════════════╣
+║                                                                          ║
+║  ┌──────────────────────────────────────────────────────────────────┐   ║
+║  │  [📄 Upload Spec]  [📋 Paste Text]  [🧪 Quick Analyze]          │   ║
+║  └──────────────────────────────────────────────────────────────────┘   ║
+║                                                                          ║
+║  💬 Conversation                                                         ║
+║  ┌──────────────────────────────────────────────────────────────────┐   ║
+║  │                                                                  │   ║
+║  │  🧠 QA-Sentinel:  Hello! I'm your AI QA assistant. Upload       │   ║
+║  │                   your spec or paste requirements and I'll       │   ║
+║  │                   generate comprehensive test cases.             │   ║
+║  │                                                                  │   ║
+║  │  👤 You:          Generate test cases for the checkout flow      │   ║
+║  │                                                                  │   ║
+║  │  🧠 QA-Sentinel:  Here are 12 test cases covering:              │   ║
+║  │                   ✅ Happy path checkout                         │   ║
+║  │                   ✅ Payment failure scenarios                   │   ║
+║  │                   ✅ Invalid coupon codes                        │   ║
+║  │                   ✅ Network timeout handling...                 │   ║
+║  │                                                                  │   ║
+║  └──────────────────────────────────────────────────────────────────┘   ║
+║  [ Type your message...                                    ] [Send →]   ║
+╚══════════════════════════════════════════════════════════════════════════╝
+```
+
+---
+
+## 🚀 Features
+
+| Feature                    | Description                                                     |
+| -------------------------- | --------------------------------------------------------------- |
+| 🤖 **Zoom Bot**            | Autonomously joins Zoom meetings via Recall.ai                  |
+| 🎙️ **Transcription**       | Real-time audio → text via OpenAI Whisper API                   |
+| 📄 **BRD / FRD**           | Auto-generates Business & Functional Requirements Documents     |
+| 📊 **Agile Plan**          | Sprint plans with user stories, story points & Gherkin criteria |
+| 🔍 **Competitor Analysis** | Market research with feature comparison matrix                  |
+| 🗺️ **Roadmap**             | MVP → V1 → V2 roadmap with tech stack recommendations           |
+| 🎨 **Wireframes**          | Screen-by-screen UI/UX descriptions with ASCII wireframes       |
+| ✅ **QA Module**           | Full test case management with categories & execution tracking  |
+| 🧠 **QA-Sentinel**         | Dedicated LLM-powered AI for QA analysis & test generation      |
+| ✏️ **Inline Editing**      | Edit any generated document directly in the browser             |
+| 📥 **Export**              | Download all documents as Markdown files                        |
+| 📋 **Paste Mode**          | Skip Zoom — paste a transcript directly for instant processing  |
+| 🐳 **Docker Ready**        | One-command start with `docker-compose up --build`              |
+
+---
+
+## 🏗️ Architecture
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        Product Manager AI                           │
+│                                                                     │
+│  ┌──────────────┐     ┌──────────────┐     ┌──────────────────┐    │
+│  │  Next.js 14  │────▶│   FastAPI    │────▶│   PostgreSQL 15  │    │
+│  │  Frontend    │◀────│   Backend    │◀────│   / SQLite       │    │
+│  │  :3000/3001  │     │   :8000      │     │   :5432          │    │
+│  └──────────────┘     └──────┬───────┘     └──────────────────┘    │
+│                              │                                      │
+│                 ┌────────────┴────────────┐                         │
+│                 │      AI Agents (GPT-4o) │                         │
+│                 │  1. 🎯 Orchestrator     │                         │
+│                 │  2. 📄 Requirements     │                         │
+│                 │  3. 📊 Agile Planning   │                         │
+│                 │  4. 🔍 Competitor Anal. │                         │
+│                 │  5. 🗺️  Roadmap         │                         │
+│                 │  6. 🎨 Wireframes       │                         │
+│                 │  7. ✅ QA Validation    │                         │
+│                 └────────────┬────────────┘                         │
+│                              │                                      │
+│         ┌────────────────────┴──────────────────┐                  │
+│         │                                       │                  │
+│  ┌──────┴───────┐                      ┌────────┴──────┐           │
+│  │  Recall.ai   │                      │  QA-Sentinel  │           │
+│  │  Zoom Bot    │                      │  LLM Server   │           │
+│  └──────────────┘                      │  :8001        │           │
+│                                        └───────────────┘           │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer                | Technology                                         |
+| -------------------- | -------------------------------------------------- |
+| **Frontend**         | Next.js 14, TypeScript, Tailwind CSS, Lucide Icons |
+| **Backend**          | FastAPI, Python 3.11+, SQLAlchemy (Async), Alembic |
+| **Database**         | PostgreSQL 15 (prod) / SQLite (local dev)          |
+| **AI Engine**        | OpenAI GPT-4o — 7 specialized agents               |
+| **Meeting Bot**      | Recall.ai (Zoom integration)                       |
+| **Transcription**    | OpenAI Whisper API                                 |
+| **QA AI**            | QA-Sentinel — custom LLM QA server + RAG pipeline  |
+| **Containerization** | Docker + Docker Compose                            |
+
+---
 
 **Stack:** Next.js 14 + FastAPI + GPT-4o + Recall.ai + PostgreSQL
 
@@ -83,6 +347,7 @@ cd d:\Ai-PM\backend
 ```
 
 Backend URLs:
+
 - API: http://127.0.0.1:8000
 - Docs: http://127.0.0.1:8000/docs
 - Health: http://127.0.0.1:8000/health
@@ -95,6 +360,7 @@ npx next dev -p 3001
 ```
 
 Frontend URL:
+
 - UI: http://127.0.0.1:3001
 
 ### 3) Start QA-Sentinel (Terminal C) — Required for "LLM Connected" status
@@ -104,6 +370,7 @@ d:\Ai-PM\backend\venv\Scripts\python.exe d:\Ai-PM\qa-sentinel\demo_server.py
 ```
 
 QA-Sentinel URL:
+
 - API: http://127.0.0.1:8001
 - Health: http://127.0.0.1:8001/health
 
