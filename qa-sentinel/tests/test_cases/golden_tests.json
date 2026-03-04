@@ -1,0 +1,46 @@
+[
+  {
+    "id": "TC-GOLDEN-001",
+    "name": "Login Feature Analysis",
+    "input": "Analyze this spec and generate test cases:\n\n## Login Feature\nUsers can login with email and password. Failed attempts show an error. After 5 failed attempts, account gets locked for 30 minutes.",
+    "expected_categories": ["TC-UI", "TC-SEC", "TC-E2E"],
+    "expected_min_test_cases": 5,
+    "expected_gaps": ["password reset", "session", "lockout timer"],
+    "expected_priorities": ["CRITICAL", "HIGH"]
+  },
+  {
+    "id": "TC-GOLDEN-002",
+    "name": "API Endpoint Test Generation",
+    "input": "Generate test cases for these API endpoints:\nGET /users - returns user list\nPOST /users - creates user\nDELETE /users/{id} - deletes user",
+    "expected_categories": ["TC-API", "TC-SEC"],
+    "expected_min_test_cases": 8,
+    "expected_gaps": ["pagination", "authentication", "rate limiting"],
+    "expected_priorities": ["CRITICAL", "HIGH", "MEDIUM"]
+  },
+  {
+    "id": "TC-GOLDEN-003",
+    "name": "Security Bug Assessment",
+    "input": "Found a bug: after logging out, pressing browser back button still shows the user's dashboard with personal data.",
+    "expected_categories": ["TC-SEC"],
+    "expected_min_test_cases": 3,
+    "expected_severity": "CRITICAL",
+    "expected_keywords": ["cache", "session", "privacy", "token"]
+  },
+  {
+    "id": "TC-GOLDEN-004",
+    "name": "E-Commerce Checkout Flow",
+    "input": "Test an e-commerce checkout: add to cart, enter shipping address, credit card payment, order confirmation email.",
+    "expected_categories": ["TC-E2E", "TC-UI", "TC-SEC", "TC-API"],
+    "expected_min_test_cases": 10,
+    "expected_gaps": ["payment failure", "inventory", "address validation"],
+    "expected_priorities": ["CRITICAL", "HIGH"]
+  },
+  {
+    "id": "TC-GOLDEN-005",
+    "name": "File Upload Feature",
+    "input": "Users can upload profile pictures. Generate comprehensive test cases.",
+    "expected_categories": ["TC-UI", "TC-SEC", "TC-PERF"],
+    "expected_min_test_cases": 8,
+    "expected_keywords": ["file size", "extension", "malicious", "MIME type"]
+  }
+]

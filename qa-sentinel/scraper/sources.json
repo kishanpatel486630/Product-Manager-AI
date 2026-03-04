@@ -1,0 +1,61 @@
+{
+  "qa_methodology": [
+    "https://www.guru99.com/software-testing.html",
+    "https://www.guru99.com/types-of-software-testing.html",
+    "https://www.guru99.com/test-case.html",
+    "https://www.guru99.com/software-testing-life-cycle.html",
+    "https://www.guru99.com/manual-testing.html",
+    "https://www.guru99.com/automation-testing.html",
+    "https://www.guru99.com/regression-testing.html",
+    "https://www.guru99.com/smoke-sanity-testing.html",
+    "https://www.softwaretestinghelp.com/types-of-software-testing/",
+    "https://www.softwaretestinghelp.com/test-case-template-examples/",
+    "https://www.softwaretestinghelp.com/how-to-write-test-cases/",
+    "https://www.softwaretestinghelp.com/regression-testing-tools-and-methods/",
+    "https://www.browserstack.com/guide/testing-types-in-software-testing",
+    "https://martinfowler.com/articles/practical-test-pyramid.html"
+  ],
+  "security_testing": [
+    "https://owasp.org/www-project-top-ten/",
+    "https://owasp.org/www-project-web-security-testing-guide/",
+    "https://owasp.org/www-community/attacks/SQL_Injection",
+    "https://owasp.org/www-community/attacks/xss/",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+    "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html"
+  ],
+  "api_testing": [
+    "https://learning.postman.com/docs/writing-scripts/test-scripts/",
+    "https://learning.postman.com/docs/sending-requests/requests/",
+    "https://swagger.io/docs/specification/basic-structure/",
+    "https://www.guru99.com/api-testing.html",
+    "https://www.softwaretestinghelp.com/api-testing-tutorial/"
+  ],
+  "performance_testing": [
+    "https://k6.io/docs/",
+    "https://www.guru99.com/performance-testing.html",
+    "https://www.guru99.com/load-testing-tutorial.html",
+    "https://www.guru99.com/stress-testing-tutorial.html",
+    "https://www.softwaretestinghelp.com/performance-testing-tutorial/"
+  ],
+  "bug_reports": [
+    "https://www.guru99.com/defect-management-process.html",
+    "https://www.guru99.com/bug-report.html",
+    "https://www.softwaretestinghelp.com/how-to-write-good-bug-report/"
+  ],
+  "qa_documentation": [
+    "https://www.guru99.com/test-plan-for-project.html",
+    "https://www.guru99.com/traceability-matrix.html",
+    "https://www.softwaretestinghelp.com/test-plan-sample/"
+  ],
+  "github_repos_for_bugs": [
+    "microsoft/vscode",
+    "facebook/react",
+    "django/django",
+    "fastapi/fastapi",
+    "mozilla/firefox-ios",
+    "flutter/flutter",
+    "vercel/next.js",
+    "pallets/flask"
+  ]
+}
